@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dashboard - Maniac Copy Trading</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin:0; background:#f4f6f8;}
+    header {background:#243B55; color:white; padding:15px 20px; display:flex; justify-content:space-between; align-items:center;}
+    header h1 {font-size:22px;}
+    header button {background:#ff7f50; border:none; padding:8px 16px; border-radius:5px; color:white; cursor:pointer;}
+    .container {padding:30px; max-width:1000px; margin:auto;}
+    .stats {display:flex; flex-wrap:wrap; justify-content:space-around;}
+    .card {background:white; width:280px; margin:10px; padding:20px; border-radius:8px; box-shadow:0 0 10px rgba(0,0,0,0.1);}
+    .card h3 {color:#243B55;}
+    table {width:100%; border-collapse:collapse; margin-top:20px;}
+    th, td {border-bottom:1px solid #ddd; padding:10px; text-align:left;}
+    th {background:#243B55; color:white;}
+    @media(max-width:700px){.stats{flex-direction:column; align-items:center;}}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Maniac Copy Trading Dashboard</h1>
+    <button onclick="logout()">Logout</button>
+  </header>
+
+  <div class="container">
+    <h2>Account Overview</h2>
+    <div class="stats">
+      <div class="card">
+        <h3>Account Balance</h3>
+        <p>$5,000.00</p>
+      </div>
+      <div class="card">
+        <h3>Profit (This Month)</h3>
+        <p>+$650.25</p>
+      </div>
+      <div class="card">
+        <h3>Active Traders Copied</h3>
+        <p>3 Traders</p>
+      </div>
+    </div>
+
+    <h2>Open Trades</h2>
+    <table>
+      <tr><th>Trader</th><th>Asset</th><th>Type</th><th>Profit/Loss</th></tr>
+      <tr><td>Trader_X</td><td>EUR/USD</td><td>Buy</td><td style="color:green;">+$120.45</td></tr>
+      <tr><td>AlphaMan</td><td>BTC/USD</td><td>Sell</td><td style="color:red;">-$45.00</td></tr>
+      <tr><td>GoldKing</td><td>XAU/USD</td><td>Buy</td><td style="color:green;">+$75.90</td></tr>
+    </table>
+
+    <h2>Top Copy Traders</h2>
+    <table>
+      <tr><th>Trader</th><th>Return (30 days)</th><th>Followers</th><th>Action</th></tr>
+      <tr><td>Trader_X</td><td>+18.2%</td><td>1,250</td><td><button>Copy</button></td></tr>
+      <tr><td>AlphaMan</td><td>+12.5%</td><td>980</td><td><button>Copy</button></td></tr>
+      <tr><td>GoldKing</td><td>+22.1%</td><td>1,400</td><td><button>Copy</button></td></tr>
+    </table>
+  </div>
+
+  <script>
+    function logout(){
+      window.location.href = "login.html";
+    }
+  </script>
+</body>
+</html>
